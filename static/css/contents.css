@@ -449,6 +449,9 @@ section .subText {
 #workArea .innerLayout .listType#establish > li#lgLibrary {
   background-image: url("../images/img_projectA10.png");
 }
+#workArea .innerLayout .listType#establish > li#kbs {
+  background-image: url("../images/img_projectA11.jpg");
+}
 #workArea .innerLayout .listType#operate {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr 1fr;
